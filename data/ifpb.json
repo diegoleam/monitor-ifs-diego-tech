@@ -711,6 +711,16 @@
       "origin": "https://www.ifpb.edu.br/servidor/editais/2026/edital-no-13-2026-dgep-1",
       "portal": "IFPB"
     },
+    "45c27369653cb476bf5af21cc0d122e49f9aecc92b3784d0fadb71b4901287f0": {
+      "date": "30/11/2026, 17:47",
+      "description": "Altera o cronograma do Edital nº 20/2026",
+      "doc": "Edital nº 26/2026 - DGEP",
+      "edital": "edital-no-020-2026-dgep",
+      "kind": "Documento publicado",
+      "link": "https://www.ifpb.edu.br/servidor/editais/2026/edital-no-020-2026-dgep/edital-no-26-2026.pdf",
+      "origin": "https://www.ifpb.edu.br/servidor/editais/2026/edital-no-020-2026-dgep",
+      "portal": "IFPB"
+    },
     "498646affd6d51ecac2b3b309f7874d9d93ccadc766f3031e7697364b672ab9b": {
       "date": "27/02/2026, 14:08",
       "description": "Divulga o Edital de Abertura retificado, do Processo Seletivo Simplificado com o objetivo de selecionar profissionais interessados em atuar, na condição de apoio pedagógico bolsistas, no Programa PartiuIF 2026",
@@ -2398,6 +2408,7 @@
     "99858f811cf1d3f93c53ef4d0036463c4caa109d8922e9e07cdc422d03ef8705",
     "566fbdd308b6fccead5ea0f08c96496f6ec1bb0e82bbee1e434427c62fa46f85",
     "1d10f879232c72339c3f66dcd4169a63914b26d449f47f8795187cd59d74429d",
-    "f2a89c806115b40443a0e5be4edbef774d89d161fa9b33177658f7ac19e13e5c"
+    "f2a89c806115b40443a0e5be4edbef774d89d161fa9b33177658f7ac19e13e5c",
+    "45c27369653cb476bf5af21cc0d122e49f9aecc92b3784d0fadb71b4901287f0"
   ]
 }
