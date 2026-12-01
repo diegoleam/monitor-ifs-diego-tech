@@ -661,6 +661,16 @@
       "origin": "https://ifsertaope.edu.br/editais/edital-n-129-2026",
       "portal": "IFSertãoPE"
     },
+    "2dd514388d863780fd4f3aaee0f9eb9b06b1cb2be00f766d9c304ebae1f9f25d": {
+      "date": "17/11/2026",
+      "description": "Ultima atualizacao: 01/12/2026 11:56 | Categoria: Pesquisa e Inovação | Situacao: Vigente",
+      "doc": "Edital publicado no IFSertãoPE",
+      "edital": "Edital n.º 133/2026 – Auxílio a projetos de pesquisa em iniciação científica e tecnológica",
+      "kind": "Novo edital",
+      "link": "https://ifsertaope.edu.br/editais/edital-n-o-133-2026",
+      "origin": "https://ifsertaope.edu.br/editais/edital-n-o-133-2026",
+      "portal": "IFSertãoPE"
+    },
     "2e15733fe47878b47ce82b5dbcde117176e119d5e741fc89a63ffd36bc41e3f8": {
       "date": "30/04/2025",
       "description": "Ultima atualizacao: 28/05/2025 00:00 | Categoria: Extensão | Situacao: Vigente",
@@ -2651,6 +2661,16 @@
       "origin": "https://ifsertaope.edu.br/editais/edital-n-109-2024-programa-de-apoio-ao-empreendedorismo-e-a-inovacao",
       "portal": "IFSertãoPE"
     },
+    "c9466e767f75e6ac5af9b9fed82839be382bee6f320fd7b8692457d642703667": {
+      "date": "17/11/2026",
+      "description": "Ultima atualizacao: 01/12/2026 11:54 | Categoria: Pesquisa e Inovação | Situacao: Vigente",
+      "doc": "Edital publicado no IFSertãoPE",
+      "edital": "Edital n.º 134/2026 – Edital de fomento aos grupos de pesquisa",
+      "kind": "Novo edital",
+      "link": "https://ifsertaope.edu.br/editais/edital-n-o-134-2026",
+      "origin": "https://ifsertaope.edu.br/editais/edital-n-o-134-2026",
+      "portal": "IFSertãoPE"
+    },
     "c9d3c46ad796affc690d290df46fe36e05ac6374d66d2280e313c567ba2c90c2": {
       "date": "14/04/2025",
       "description": "Ultima atualizacao: 16/05/2025 10:58 | Categoria: Pesquisa e Inovação | Situacao: Vigente",
@@ -3302,6 +3322,8 @@
     "406da28deddbe4f9ad51c92fa6a940aa6ba76d47dadf668eeeb0d08708db1923",
     "6351a5131071d1283b75dbc573d1501bd2336bdddadf202d38245b81ca8d61c5",
     "394acf1da8ae359ed0c7b86aea4fcde54f96a3b028e3974c019973ee235fcab3",
-    "0e22ffaa1d9926e9bbb6403338a424867f89adddefe071645a21d28983875554"
+    "0e22ffaa1d9926e9bbb6403338a424867f89adddefe071645a21d28983875554",
+    "8a80fad40a1f62ce10c8007c61580c1c897656ef30a80dd5c1ebeef07285760b",
+    "a3eba19b554006a0e9575f9bc66508440bcef0508953d0a426362c6d2bb5382e"
   ]
 }
