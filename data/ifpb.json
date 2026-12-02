@@ -2201,6 +2201,16 @@
       "origin": "https://www.ifpb.edu.br/concursopublico/outros-editais/vigentes/edital-no-96-2026-bolsa-formacao-aquicultura",
       "portal": "IFPB"
     },
+    "e80efce84421ddb1cfe031f67fc9349bc0e862c95e7a43e0dfbc36c85f12fed5": {
+      "date": "02/12/2026, 22:10",
+      "description": "Altera o cronograma do Edital nº 20/2026",
+      "doc": "Edital nº 27/2026 - DGEP",
+      "edital": "edital-no-020-2026-dgep",
+      "kind": "Documento publicado",
+      "link": "https://www.ifpb.edu.br/servidor/editais/2026/edital-no-020-2026-dgep/edital-n-27_2026.pdf",
+      "origin": "https://www.ifpb.edu.br/servidor/editais/2026/edital-no-020-2026-dgep",
+      "portal": "IFPB"
+    },
     "e85cb52a00ae5659686e954c20c953558094d4e380f17b19ae8853ddbcfbc72f": {
       "date": "09/11/2026, 10:55",
       "description": "Altera o Edital nº 020/2026 - DGEP",
@@ -2420,6 +2430,7 @@
     "1d10f879232c72339c3f66dcd4169a63914b26d449f47f8795187cd59d74429d",
     "f2a89c806115b40443a0e5be4edbef774d89d161fa9b33177658f7ac19e13e5c",
     "45c27369653cb476bf5af21cc0d122e49f9aecc92b3784d0fadb71b4901287f0",
-    "cfb7f9600d0e3074251f10788ccaf10f05b8fa8e95c88581a3a44f69e7264cf2"
+    "cfb7f9600d0e3074251f10788ccaf10f05b8fa8e95c88581a3a44f69e7264cf2",
+    "e80efce84421ddb1cfe031f67fc9349bc0e862c95e7a43e0dfbc36c85f12fed5"
   ]
 }
