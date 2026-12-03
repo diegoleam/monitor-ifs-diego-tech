@@ -241,6 +241,16 @@
       "origin": "https://www.ifpb.edu.br/concursopublico/outros-editais/vigentes/edital-no-148-2026-programa-mulheres-mil-cuidados",
       "portal": "IFPB"
     },
+    "1942c04dcbe4df44c79a1af812f7a3e788909c38c8843d977e3319f619a0390b": {
+      "date": "03/12/2026, 21:48",
+      "description": "Divulga a relação final de candidatos inscritos - Edital 161/2026 do Processo Seletivo Simplificado que visa selecionar profissionais interessados em atuar, na condição de professores formadores, nos cursos a serem ofertados pela Bolsa-Formação, na modalidade Educação Presencial.",
+      "doc": "Relação Final de Candidatos Inscritos - Edital 161/2026 - Seleção de Professor-Formador (Sapé)",
+      "edital": "edital-no-161-2026-selecao-de-professor-formador-sape",
+      "kind": "Documento publicado",
+      "link": "https://www.ifpb.edu.br/concursopublico/outros-editais/vigentes/edital-no-161-2026-selecao-de-professor-formador-sape/inscricoes_confirmadas_161_2026_final.pdf",
+      "origin": "https://www.ifpb.edu.br/concursopublico/outros-editais/vigentes/edital-no-161-2026-selecao-de-professor-formador-sape",
+      "portal": "IFPB"
+    },
     "1960a88e884a5820131d6fa2ed7477960e0c4e5ccd36007704c055b719a38637": {
       "date": "11/09/2026, 19:18",
       "description": "Divulga o resultado preliminar pós-recursos e altera o cronograma do Edital nº 13/2026 - DGEP",
@@ -1691,6 +1701,16 @@
       "origin": "https://www.ifpb.edu.br/servidor/editais/2026/edital-no-13-2026-dgep-1",
       "portal": "IFPB"
     },
+    "ad4807cc8b74992fe6651e3ad7df8563bfe2eac0f88d35921e6406504514197f": {
+      "date": "03/12/2026, 21:52",
+      "description": "Divulga a relação preliminar de candidatos inscritos - Edital 164/2026 - Professor substituto",
+      "doc": "Relação Preliminar de Candidatos Inscritos - Edital 164/2026",
+      "edital": "edital-no-164-2026-professor-substituto-do-ifpb",
+      "kind": "Documento publicado",
+      "link": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/inscricoes_confirmadas_164_2026_preliminar.pdf",
+      "origin": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb",
+      "portal": "IFPB"
+    },
     "ae2976dacf25838c5c3c3f96f019f3b055d9bbe83728deece8b4342509d28934": {
       "date": "12/08/2026, 03:38",
       "description": "Divulga o resultado final - Edital nº 116/2026 – Processo Seletivo Simplificado com o objetivo de selecionar profissionais interessados em atuar, na condição de mobilizador social bolsistas, nos cursos ofertados pelo Programa Mulheres Mil + Cuidados",
@@ -2431,6 +2451,8 @@
     "f2a89c806115b40443a0e5be4edbef774d89d161fa9b33177658f7ac19e13e5c",
     "45c27369653cb476bf5af21cc0d122e49f9aecc92b3784d0fadb71b4901287f0",
     "cfb7f9600d0e3074251f10788ccaf10f05b8fa8e95c88581a3a44f69e7264cf2",
-    "e80efce84421ddb1cfe031f67fc9349bc0e862c95e7a43e0dfbc36c85f12fed5"
+    "e80efce84421ddb1cfe031f67fc9349bc0e862c95e7a43e0dfbc36c85f12fed5",
+    "1942c04dcbe4df44c79a1af812f7a3e788909c38c8843d977e3319f619a0390b",
+    "ad4807cc8b74992fe6651e3ad7df8563bfe2eac0f88d35921e6406504514197f"
   ]
 }
