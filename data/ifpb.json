@@ -2291,6 +2291,16 @@
       "origin": "https://www.ifpb.edu.br/concursopublico/outros-editais/vigentes/edital-no-1-2026-aquicultura",
       "portal": "IFPB"
     },
+    "ec096db66f1397bb14d461cdc378ae63ba8107b5d1314e53cfdbd5d1f59ec33c": {
+      "date": "07/12/2026, 17:01",
+      "description": "Divulga a relação Final de candidatos inscritos - Edital 164/2026 - Professor substituto",
+      "doc": "Relação Final de Candidatos Inscritos - Edital 164/2026",
+      "edital": "edital-no-164-2026-professor-substituto-do-ifpb",
+      "kind": "Documento publicado",
+      "link": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/inscricoes_confirmadas_164_2026_final.pdf",
+      "origin": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb",
+      "portal": "IFPB"
+    },
     "ecd122f34855502e4b8af5e77c98e12fa654fe00c7b824c7400f904ba6adc14c": {
       "date": "04/06/2026, 15:11",
       "description": "ANEXO II - FICHA DE AUTOAVALIAÇÃO",
@@ -2464,6 +2474,7 @@
     "e80efce84421ddb1cfe031f67fc9349bc0e862c95e7a43e0dfbc36c85f12fed5",
     "1942c04dcbe4df44c79a1af812f7a3e788909c38c8843d977e3319f619a0390b",
     "ad4807cc8b74992fe6651e3ad7df8563bfe2eac0f88d35921e6406504514197f",
-    "fa6546d14d909a78e99e27f6375407149d2f7ae6fec27b6948772ac0a2b3d82b"
+    "fa6546d14d909a78e99e27f6375407149d2f7ae6fec27b6948772ac0a2b3d82b",
+    "ec096db66f1397bb14d461cdc378ae63ba8107b5d1314e53cfdbd5d1f59ec33c"
   ]
 }
