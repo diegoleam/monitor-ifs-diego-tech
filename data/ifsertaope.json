@@ -571,6 +571,16 @@
       "origin": "https://ifsertaope.edu.br/editais/edital-no-85-2024",
       "portal": "IFSertãoPE"
     },
+    "24f2365302d82ac8c4df88a43dff76c5f0bee0bef4fec6b75264a1ef2100a51a": {
+      "date": "07/12/2026",
+      "description": "Ultima atualizacao: 07/12/2026 20:08 | Categoria: Extensão | Situacao: Vigente",
+      "doc": "Edital publicado no IFSertãoPE",
+      "edital": "Edital n.º 157/2026 – Seleção simplificada para bolsistas na função de Supervisor e de Apoio Administrativo do Programa Mulheres Mil",
+      "kind": "Novo edital",
+      "link": "https://ifsertaope.edu.br/editais/edital-n-o-157-2026",
+      "origin": "https://ifsertaope.edu.br/editais/edital-n-o-157-2026",
+      "portal": "IFSertãoPE"
+    },
     "2672bc4d761138799104af887b0838b9a206dbbc4cd0a1557161ac0aa404addb": {
       "date": "28/10/2024",
       "description": "Ultima atualizacao: 11/04/2025 09:39 | Categoria: Extensão | Situacao: Vigente",
@@ -2083,7 +2093,7 @@
     },
     "9a8a25249701474fab10ab235dfd7c6ab02bb7a25af63e489b8836623677f9ff": {
       "date": "06/11/2026",
-      "description": "Ultima atualizacao: 16/11/2026 09:56 | Categoria: Ensino | Situacao: Vigente",
+      "description": "Ultima atualizacao: 07/12/2026 20:03 | Categoria: Ensino | Situacao: Vigente",
       "doc": "Edital publicado no IFSertãoPE",
       "edital": "Edital n.º 131/2026 – Processo seletivo para transferência interna e externa em cursos técnicos de nível médio",
       "kind": "Novo edital",
@@ -2713,7 +2723,7 @@
     },
     "ccb17ecc71ece0fd32800f96ffb2fd3214d5900a38bfed8e84118f7a82dc8bec": {
       "date": "06/11/2026",
-      "description": "Ultima atualizacao: 17/11/2026 11:04 | Categoria: Ensino | Situacao: Vigente",
+      "description": "Ultima atualizacao: 07/12/2026 20:09 | Categoria: Ensino | Situacao: Vigente",
       "doc": "Edital publicado no IFSertãoPE",
       "edital": "Edital n.º 130/2026 – Processo seletivo para transferência, reingresso, professor da rede pública e portador de diploma",
       "kind": "Novo edital",
@@ -3352,6 +3362,9 @@
     "9d4e5b5ff1727354ec47cfd7e4a7da310d15b3dda269beec55b406d6da3db640",
     "e55fcd07b1a50bd5254323e40f5648b034689c970bac17f4333fdee06551e22b",
     "7991dd860ca58ef7479059eadb223c2ddafbe8b37ebdbc0b7ad21d55c8bea75b",
-    "cba041975234b0c3f9cf4c9b711c7617f2cbe8f299886abd039bd2fa2b292481"
+    "cba041975234b0c3f9cf4c9b711c7617f2cbe8f299886abd039bd2fa2b292481",
+    "56d138189460046c0ed70612afb389466c13c8a8987d4035c3ec41415c870869",
+    "abe151b826ae44df155b2f1eb075e91543221244ca87e09595f2b353668a1634",
+    "c888634bb8acc4b8fed7f38963711fcea2c97c759c68301fb2816e953da6a989"
   ]
 }
