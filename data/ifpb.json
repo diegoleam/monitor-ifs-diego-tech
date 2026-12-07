@@ -351,6 +351,16 @@
       "origin": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-149-2026-professor-substituto-do-ifpb",
       "portal": "IFPB"
     },
+    "23db6f6ba7f7735a07a946869bf7a1cb5d2b50cd86b0aa133d24e72789d84dd8": {
+      "date": "07/12/2026, 21:42",
+      "description": "Divulga o Edital nº 170/2026 da Composição da Banca Examinadora (desempenho didático e títulos) referente ao Edital nº 164/2026 – professor substituto",
+      "doc": "Edital 170/2026 de Composição da Banca Examinadora do Edital 164/2026",
+      "edital": "edital-no-164-2026-professor-substituto-do-ifpb",
+      "kind": "Documento publicado",
+      "link": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/edital-170_2026-de-divulgacao-da-banca-do-edital-164_2026-prof-substituto.pdf",
+      "origin": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb",
+      "portal": "IFPB"
+    },
     "2632ada6cca2220bff3488a9b3f13fc911df35848cd4c62495dd8b9248ef009e": {
       "date": "07/10/2026, 03:19",
       "description": "1ª Convocação - Edital nº 130/2026 - Campus Sapé (em implantação)",
@@ -2475,6 +2485,7 @@
     "1942c04dcbe4df44c79a1af812f7a3e788909c38c8843d977e3319f619a0390b",
     "ad4807cc8b74992fe6651e3ad7df8563bfe2eac0f88d35921e6406504514197f",
     "fa6546d14d909a78e99e27f6375407149d2f7ae6fec27b6948772ac0a2b3d82b",
-    "ec096db66f1397bb14d461cdc378ae63ba8107b5d1314e53cfdbd5d1f59ec33c"
+    "ec096db66f1397bb14d461cdc378ae63ba8107b5d1314e53cfdbd5d1f59ec33c",
+    "23db6f6ba7f7735a07a946869bf7a1cb5d2b50cd86b0aa133d24e72789d84dd8"
   ]
 }
