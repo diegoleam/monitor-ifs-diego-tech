@@ -2233,7 +2233,7 @@
     },
     "a876b966aa24dfe0727dabf7ea220ae5cfa3aab6f0bfe4f9dd92db4a50b72456": {
       "date": "12/03/2026",
-      "description": "Ultima atualizacao: 07/12/2026 22:05 | Categoria: Gestão de Pessoas , Remoção Interna | Situacao: Vigente",
+      "description": "Ultima atualizacao: 08/12/2026 15:40 | Categoria: Gestão de Pessoas , Remoção Interna | Situacao: Vigente",
       "doc": "Edital publicado no IFSertãoPE",
       "edital": "Edital n.º 31/2026 – Processo seletivo para remoção interna",
       "kind": "Novo edital",
@@ -3312,7 +3312,18 @@
       "portal": "IFSertãoPE"
     }
   },
-  "pending": {},
+  "pending": {
+    "f4dbea72d8763ed3d5031af02068a1169af020d96fbf5bb14c79980c524d0ee4": {
+      "date": "12/03/2026",
+      "description": "Ultima atualizacao: 08/12/2026 15:40 | Categoria: Gestão de Pessoas , Remoção Interna | Situacao: Vigente",
+      "doc": "Atualizacao registrada na listagem oficial",
+      "edital": "Edital n.º 31/2026 – Processo seletivo para remoção interna",
+      "kind": "Edital atualizado",
+      "link": "https://ifsertaope.edu.br/editais/edital-n-o-31-2026",
+      "origin": "https://ifsertaope.edu.br/editais/edital-n-o-31-2026",
+      "portal": "IFSertãoPE"
+    }
+  },
   "sent": [
     "213f260bb335f04bb1f0f7a54e43396c627cde018d2521b1aca19f15e6de32c5",
     "192ac37ef30678d31597b33a6895258763a40e379a6630739c54b064bae9dd7a",
