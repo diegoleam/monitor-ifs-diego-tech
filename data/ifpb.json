@@ -651,6 +651,16 @@
       "origin": "https://www.ifpb.edu.br/concursopublico/outros-editais/vigentes/edital-no-118-2026-selecao-de-agentes-para-o-programa-mulheres-mil",
       "portal": "IFPB"
     },
+    "3d90521dcd0a0d7c72c174edae879bbfe8ba7a3d3b63ba464b7a817fa0e69ece": {
+      "date": "09/12/2026, 20:26",
+      "description": "Divulga o Edital 171 de retificação do Edital 162/2026 de Abertura do Processo Seletivo Simplificado que visa selecionar profissionais interessados em atuar, na condição de professores educadores, no Curso Superior de Bacharelado em Zootecnia do Campus Sousa, no ambito do PRONERA",
+      "doc": "Edital 162/2026 retificado pelo Edital 171/2026 - Seleção de Professor Educador para o Curso de Zootecnia",
+      "edital": "edital-no-162-2026-selecao-de-professor-educador-para-o-curso-superior-bacharelado-de-zootecnia",
+      "kind": "Documento publicado",
+      "link": "https://www.ifpb.edu.br/concursopublico/outros-editais/vigentes/edital-no-162-2026-selecao-de-professor-educador-para-o-curso-superior-bacharelado-de-zootecnia/edital-162-2026-retificado-pelo-edital-171-professor-educador-zootecnia.pdf",
+      "origin": "https://www.ifpb.edu.br/concursopublico/outros-editais/vigentes/edital-no-162-2026-selecao-de-professor-educador-para-o-curso-superior-bacharelado-de-zootecnia",
+      "portal": "IFPB"
+    },
     "3db00f4ac13d7096eef9b87bc3ebe5decd5e895f5b018d6a289db70355890a0c": {
       "date": "17/08/2026, 17:49",
       "description": "Divulga o resultado preliminar - Edital nº 119/2026 – Processo Seletivo Simplificado com o objetivo de selecionar profissionais interessados em atuar, na condição de professores bolsistas, no PMMil",
@@ -2486,6 +2496,7 @@
     "ad4807cc8b74992fe6651e3ad7df8563bfe2eac0f88d35921e6406504514197f",
     "fa6546d14d909a78e99e27f6375407149d2f7ae6fec27b6948772ac0a2b3d82b",
     "ec096db66f1397bb14d461cdc378ae63ba8107b5d1314e53cfdbd5d1f59ec33c",
-    "23db6f6ba7f7735a07a946869bf7a1cb5d2b50cd86b0aa133d24e72789d84dd8"
+    "23db6f6ba7f7735a07a946869bf7a1cb5d2b50cd86b0aa133d24e72789d84dd8",
+    "3d90521dcd0a0d7c72c174edae879bbfe8ba7a3d3b63ba464b7a817fa0e69ece"
   ]
 }
