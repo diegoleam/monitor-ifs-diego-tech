@@ -1251,6 +1251,16 @@
       "origin": "https://www.ifpb.edu.br/concursopublico/outros-editais/vigentes/edital-no-94-2026-programa-mulheres-mil-cuidados",
       "portal": "IFPB"
     },
+    "74ca6b34793df0ba30c0f8396decf1bd80e119d1f519a14c8ff0427412a31f54": {
+      "date": "10/12/2026, 20:13",
+      "description": "Resultado preliminar pós-recursos do Edital nº 20/2026 - DGEP",
+      "doc": "Resultado preliminar pós-recursos",
+      "edital": "edital-no-020-2026-dgep",
+      "kind": "Documento publicado",
+      "link": "https://www.ifpb.edu.br/servidor/editais/2026/edital-no-020-2026-dgep/resultado-final-preliminar-pos-recurso.pdf",
+      "origin": "https://www.ifpb.edu.br/servidor/editais/2026/edital-no-020-2026-dgep",
+      "portal": "IFPB"
+    },
     "760ab28d7444075c593c9e1a9a9fb06326c898807cae51537213365959b4ccb6": {
       "date": "14/01/2026, 14:09",
       "description": "Processo Seletivo Simplificado que visa selecionar profissionais interessados em atuar, na condição de professores formadores, nos cursos a serem ofertados pela Bolsa-Formação Aquicultura, na modalidade Educação Presencial",
@@ -2508,6 +2518,7 @@
     "ec096db66f1397bb14d461cdc378ae63ba8107b5d1314e53cfdbd5d1f59ec33c",
     "23db6f6ba7f7735a07a946869bf7a1cb5d2b50cd86b0aa133d24e72789d84dd8",
     "3d90521dcd0a0d7c72c174edae879bbfe8ba7a3d3b63ba464b7a817fa0e69ece",
-    "c6f91678456bc9c01b347e4825b08f0ebd507d7dcd75655348ef309c96c4d90c"
+    "c6f91678456bc9c01b347e4825b08f0ebd507d7dcd75655348ef309c96c4d90c",
+    "74ca6b34793df0ba30c0f8396decf1bd80e119d1f519a14c8ff0427412a31f54"
   ]
 }
