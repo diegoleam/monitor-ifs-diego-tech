@@ -1071,6 +1071,16 @@
       "origin": "https://www.ifpb.edu.br/concursopublico/outros-editais/vigentes/edital-no-118-2026-selecao-de-agentes-para-o-programa-mulheres-mil",
       "portal": "IFPB"
     },
+    "65a25db344efb7a747997532c2b102c57b0357cb03052efd128557073dfcc0d9": {
+      "date": "12/12/2026, 01:42",
+      "description": "Divulga Edital 164/2026 retificado pelo Edital 172/2026 - Prof. Substituto – referente a ajuste no Item 17. Do Cronograma. As demais condições mantêm-se inalteradas.",
+      "doc": "Edital 164/2026 retificado pelo Edital 172/2026 - Professor Substituto",
+      "edital": "edital-no-164-2026-professor-substituto-do-ifpb",
+      "kind": "Documento publicado",
+      "link": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/edital-164-2026-de-abertura-retificado-pelo-edital-172-professor-substituto.pdf",
+      "origin": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb",
+      "portal": "IFPB"
+    },
     "66ad433f58d7a092e10eb3159569c085e251fcff3137406e6b2c41e73dbc6878": {
       "date": "14/09/2026, 15:10",
       "description": "Divulga o resultado preliminar - Edital nº 130/2026 – Processo Seletivo Simplificado que visa selecionar profissionais interessados em atuar, na condição de professores formadores, nos cursos a serem ofertados pela Bolsa-Formação, na modalidade Educação Presencial.",
@@ -2519,6 +2529,7 @@
     "23db6f6ba7f7735a07a946869bf7a1cb5d2b50cd86b0aa133d24e72789d84dd8",
     "3d90521dcd0a0d7c72c174edae879bbfe8ba7a3d3b63ba464b7a817fa0e69ece",
     "c6f91678456bc9c01b347e4825b08f0ebd507d7dcd75655348ef309c96c4d90c",
-    "74ca6b34793df0ba30c0f8396decf1bd80e119d1f519a14c8ff0427412a31f54"
+    "74ca6b34793df0ba30c0f8396decf1bd80e119d1f519a14c8ff0427412a31f54",
+    "65a25db344efb7a747997532c2b102c57b0357cb03052efd128557073dfcc0d9"
   ]
 }
