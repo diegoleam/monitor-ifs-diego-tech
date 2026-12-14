@@ -1881,6 +1881,16 @@
       "origin": "https://www.ifpb.edu.br/concursopublico/outros-editais/vigentes/edital-no-161-2026-selecao-de-professor-formador-sape",
       "portal": "IFPB"
     },
+    "b9b71e5841857e1736dc6a27990ab9157e33a6f1a2967e4d8336c92b4118467a": {
+      "date": "14/12/2026, 20:42",
+      "description": "Divulga Edital 176/2026 de Convocação dos candidatos para a realização da Prova de Desempenho Didático (ambiente virtual) do Edital 164/2026, contendo data, hora (local) e turno.",
+      "doc": "Edital 176/2026 - Convocação para a Prova de Desempenho do Edital 164/2026",
+      "edital": "edital-no-164-2026-professor-substituto-do-ifpb",
+      "kind": "Documento publicado",
+      "link": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb/edital-176_2026-de-convocacao-para-prova-de-desempenho-do-edital-164-2026.pdf",
+      "origin": "https://www.ifpb.edu.br/concursopublico/professor-substituto/vigentes/edital-no-164-2026-professor-substituto-do-ifpb",
+      "portal": "IFPB"
+    },
     "b9d51040e934398f08852c51a5cc1b0d024edecf952e62b204d112dd42b80f1c": {
       "date": "26/08/2026, 17:19",
       "description": "Oferta vagas de remoção para docentes de diversos códigos",
@@ -2552,6 +2562,7 @@
     "74ca6b34793df0ba30c0f8396decf1bd80e119d1f519a14c8ff0427412a31f54",
     "65a25db344efb7a747997532c2b102c57b0357cb03052efd128557073dfcc0d9",
     "b831ece1afe5e93e9cdf3db3c5e9572e2b2103413ae1060a97c2a2110f098cdc",
-    "77a563b8e9b66d7ff0361c29a375b07237b0af372363dc774632c9f5a45f523c"
+    "77a563b8e9b66d7ff0361c29a375b07237b0af372363dc774632c9f5a45f523c",
+    "b9b71e5841857e1736dc6a27990ab9157e33a6f1a2967e4d8336c92b4118467a"
   ]
 }
