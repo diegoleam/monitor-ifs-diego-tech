@@ -1291,6 +1291,16 @@
       "origin": "https://www.ifpb.edu.br/concursopublico/outros-editais/vigentes/edital-no-2-2026-qualifica-mais-energife",
       "portal": "IFPB"
     },
+    "77a563b8e9b66d7ff0361c29a375b07237b0af372363dc774632c9f5a45f523c": {
+      "date": "14/12/2026, 18:46",
+      "description": "Resultado final do Edital nº 20/2026 - DGEP",
+      "doc": "Resultado final",
+      "edital": "edital-no-020-2026-dgep",
+      "kind": "Documento publicado",
+      "link": "https://www.ifpb.edu.br/servidor/editais/2026/edital-no-020-2026-dgep/resultado-final-edital-n-20_2026-dgep.pdf",
+      "origin": "https://www.ifpb.edu.br/servidor/editais/2026/edital-no-020-2026-dgep",
+      "portal": "IFPB"
+    },
     "790bca598ee4580d2a80a7a7ee86fc601b318ca554b4383368707f0ed0d5694f": {
       "date": "26/06/2026, 19:18",
       "description": "Divulga o resultado preliminar - Edital nº 96/2026 – Processo Seletivo Simplificado que visa selecionar professores formadores para a Bolsa-Formação Aquicultura, na modalidade Educação Presencial.",
@@ -2541,6 +2551,7 @@
     "c6f91678456bc9c01b347e4825b08f0ebd507d7dcd75655348ef309c96c4d90c",
     "74ca6b34793df0ba30c0f8396decf1bd80e119d1f519a14c8ff0427412a31f54",
     "65a25db344efb7a747997532c2b102c57b0357cb03052efd128557073dfcc0d9",
-    "b831ece1afe5e93e9cdf3db3c5e9572e2b2103413ae1060a97c2a2110f098cdc"
+    "b831ece1afe5e93e9cdf3db3c5e9572e2b2103413ae1060a97c2a2110f098cdc",
+    "77a563b8e9b66d7ff0361c29a375b07237b0af372363dc774632c9f5a45f523c"
   ]
 }
