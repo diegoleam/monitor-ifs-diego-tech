@@ -1861,6 +1861,16 @@
       "origin": "https://www.ifpb.edu.br/concursopublico/outros-editais/vigentes/edital-no-119-2026-vagas-remanescentes-programa-mulheres-mil",
       "portal": "IFPB"
     },
+    "b831ece1afe5e93e9cdf3db3c5e9572e2b2103413ae1060a97c2a2110f098cdc": {
+      "date": "14/12/2026, 18:03",
+      "description": "Divulga o Edital 161/2026 retificado pelo Edital 174/2026",
+      "doc": "Edital 161/2026 retificado pelo Edital 174/2026 - Seleção de Professor-Formador (Sapé)",
+      "edital": "edital-no-161-2026-selecao-de-professor-formador-sape",
+      "kind": "Documento publicado",
+      "link": "https://www.ifpb.edu.br/concursopublico/outros-editais/vigentes/edital-no-161-2026-selecao-de-professor-formador-sape/edital-161-2026-retificado-pelo-edital-174-selecao-de-professores-ted-apoio-a-implantacao-sape.pdf",
+      "origin": "https://www.ifpb.edu.br/concursopublico/outros-editais/vigentes/edital-no-161-2026-selecao-de-professor-formador-sape",
+      "portal": "IFPB"
+    },
     "b9d51040e934398f08852c51a5cc1b0d024edecf952e62b204d112dd42b80f1c": {
       "date": "26/08/2026, 17:19",
       "description": "Oferta vagas de remoção para docentes de diversos códigos",
@@ -2530,6 +2540,7 @@
     "3d90521dcd0a0d7c72c174edae879bbfe8ba7a3d3b63ba464b7a817fa0e69ece",
     "c6f91678456bc9c01b347e4825b08f0ebd507d7dcd75655348ef309c96c4d90c",
     "74ca6b34793df0ba30c0f8396decf1bd80e119d1f519a14c8ff0427412a31f54",
-    "65a25db344efb7a747997532c2b102c57b0357cb03052efd128557073dfcc0d9"
+    "65a25db344efb7a747997532c2b102c57b0357cb03052efd128557073dfcc0d9",
+    "b831ece1afe5e93e9cdf3db3c5e9572e2b2103413ae1060a97c2a2110f098cdc"
   ]
 }
