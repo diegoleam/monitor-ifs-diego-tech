@@ -993,7 +993,7 @@
     },
     "447ee1704766d82afa751bce10d865fddaded0a8d6a09bdd45ac76264ea60400": {
       "date": "28/09/2026",
-      "description": "Ultima atualizacao: 15/12/2026 15:14 | Categoria: Ensino | Situacao: Vigente",
+      "description": "Ultima atualizacao: 15/12/2026 15:18 | Categoria: Ensino | Situacao: Encerrado",
       "doc": "Edital publicado no IFSertãoPE",
       "edital": "Edital n.º 115/2026 – Processo Seletivo para os Cursos Técnicos de Nível Médio na Modalidade Subsequente (Pós-Médio)",
       "kind": "Novo edital",
@@ -1233,7 +1233,7 @@
     },
     "5abaa52df66fdee4cb0d2813c0cea913691b5ffd437606dc03b03b2ab6580850": {
       "date": "28/09/2026",
-      "description": "Ultima atualizacao: 10/12/2026 15:48 | Categoria: Ensino | Situacao: Vigente",
+      "description": "Ultima atualizacao: 15/12/2026 15:18 | Categoria: Ensino | Situacao: Encerrado",
       "doc": "Edital publicado no IFSertãoPE",
       "edital": "Edital n.º 125/2026 – Processo Seletivo para os Cursos Técnicos de Nível Médio na Modalidade Educação de Jovens e Adultos (Proeja) e Proeja FIC",
       "kind": "Novo edital",
@@ -3163,7 +3163,7 @@
     },
     "f5ecb3a6f892d0a18c09cf198ae9d1c1f88b7755bc5bda772900281516c07796": {
       "date": "28/09/2026",
-      "description": "Ultima atualizacao: 10/12/2026 15:41 | Categoria: Ensino | Situacao: Vigente",
+      "description": "Ultima atualizacao: 15/12/2026 15:18 | Categoria: Ensino | Situacao: Encerrado",
       "doc": "Edital publicado no IFSertãoPE",
       "edital": "Edital n.º 114/2026 – Processo Seletivo para os Cursos Técnicos de Nível Médio na Modalidade Médio Integrado ao Técnico",
       "kind": "Novo edital",
@@ -3394,6 +3394,9 @@
     "e4bc1e582436fbcd23ee2273f694df28eaf56838b7ccd7009af7475d3e893eb4",
     "b14dac9a18bc531244bf6362a4b4785cb0ad399c78e2a1eca311273674095f8e",
     "6bccb71acaa49b4bfe2c34633eabc878f5102c8434b6d8932eb16f9a9614c6b8",
-    "f88a10cc96ad60130c290ab6e0579e3d5f79040998ea537b40202e641efeab27"
+    "f88a10cc96ad60130c290ab6e0579e3d5f79040998ea537b40202e641efeab27",
+    "0ffb7d92462866d5b60d0eadda6e1132b809c649e9659e0b8759360e7d4ce92d",
+    "7bf264ad51f99d1a325706219ac447e5ccf3cbac1c66538a5bf0a8cdf69a6b26",
+    "e3436caeef007c903d5a2cbdd7b1114933bb13dda9a9400c64069053e27dee0e"
   ]
 }
