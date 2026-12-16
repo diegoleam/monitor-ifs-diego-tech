@@ -1721,6 +1721,16 @@
       "origin": "https://www.ifpb.edu.br/concursopublico/outros-editais/vigentes/edital-no-161-2026-selecao-de-professor-formador-sape",
       "portal": "IFPB"
     },
+    "a8be159b2072233c79f69c1f91089eaa26f5b474f8107d918affc3d6fcba2955": {
+      "date": "16/12/2026, 18:25",
+      "description": "Divulga o Edital 178/2026 de retificação do Edital 162/2026 que estabelece prazo excepcional para que todos os candidatos com inscrição realizada no referido processo seletivo possam anexar documentação complementar comprobatória",
+      "doc": "Edital 178/2026 de retificação do Edital 162/2026 - Seleção de Professor Educador para o Curso de Zootecnia",
+      "edital": "edital-no-162-2026-selecao-de-professor-educador-para-o-curso-superior-bacharelado-de-zootecnia",
+      "kind": "Documento publicado",
+      "link": "https://www.ifpb.edu.br/concursopublico/outros-editais/vigentes/edital-no-162-2026-selecao-de-professor-educador-para-o-curso-superior-bacharelado-de-zootecnia/edital-178-2026-de-retificacao-professor-educador-zootecnia.pdf",
+      "origin": "https://www.ifpb.edu.br/concursopublico/outros-editais/vigentes/edital-no-162-2026-selecao-de-professor-educador-para-o-curso-superior-bacharelado-de-zootecnia",
+      "portal": "IFPB"
+    },
     "a8ead23e59525f7778df28660018482fcb115e260c1ff53c919f60fbd438d9d0": {
       "date": "11/03/2026, 00:38",
       "description": "Divulga a relação final de candidatos inscritos, do Processo Seletivo Simplificado com o objetivo de selecionar profissionais interessados em atuar, na condição de apoio pedagógico bolsistas, no Programa PartiuIF 2026",
@@ -2574,6 +2584,7 @@
     "b831ece1afe5e93e9cdf3db3c5e9572e2b2103413ae1060a97c2a2110f098cdc",
     "77a563b8e9b66d7ff0361c29a375b07237b0af372363dc774632c9f5a45f523c",
     "b9b71e5841857e1736dc6a27990ab9157e33a6f1a2967e4d8336c92b4118467a",
-    "fa540032502b4e1bf62ae70281df7de7a301acb937e95eac9e877398be3b4c86"
+    "fa540032502b4e1bf62ae70281df7de7a301acb937e95eac9e877398be3b4c86",
+    "a8be159b2072233c79f69c1f91089eaa26f5b474f8107d918affc3d6fcba2955"
   ]
 }
