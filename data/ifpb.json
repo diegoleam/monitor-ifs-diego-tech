@@ -2562,18 +2562,7 @@
       "portal": "IFPB"
     }
   },
-  "pending": {
-    "352929349271457140e5419b3c76854d4da99b81e63fda940b8663cf032dae78": {
-      "date": "16/12/2026, 19:12",
-      "description": "Divulga o resultado final - Edital 161/2026 – Processo Seletivo Simplificado que visa selecionar profissionais interessados em atuar, na condição de professores formadores, nos cursos a serem ofertados pela Bolsa-Formação, na modalidade Educação Presencial.",
-      "doc": "Resultado Final – Edital 161/2026 – Seleção de Professor-Formador (Sapé)",
-      "edital": "edital-no-161-2026-selecao-de-professor-formador-sape",
-      "kind": "Documento publicado",
-      "link": "https://www.ifpb.edu.br/concursopublico/outros-editais/vigentes/edital-no-161-2026-selecao-de-professor-formador-sape/resultado_final_comeliminados.pdf",
-      "origin": "https://www.ifpb.edu.br/concursopublico/outros-editais/vigentes/edital-no-161-2026-selecao-de-professor-formador-sape",
-      "portal": "IFPB"
-    }
-  },
+  "pending": {},
   "sent": [
     "99811db6ee499ffe7c260a57840fb0d10c438fe0d18c7de7938963a88df54c4c",
     "30e042791eb3aedebb2e39d9a26e88217efb58b460382f063f26077019e6edf0",
@@ -2606,6 +2595,7 @@
     "77a563b8e9b66d7ff0361c29a375b07237b0af372363dc774632c9f5a45f523c",
     "b9b71e5841857e1736dc6a27990ab9157e33a6f1a2967e4d8336c92b4118467a",
     "fa540032502b4e1bf62ae70281df7de7a301acb937e95eac9e877398be3b4c86",
-    "a8be159b2072233c79f69c1f91089eaa26f5b474f8107d918affc3d6fcba2955"
+    "a8be159b2072233c79f69c1f91089eaa26f5b474f8107d918affc3d6fcba2955",
+    "352929349271457140e5419b3c76854d4da99b81e63fda940b8663cf032dae78"
   ]
 }
