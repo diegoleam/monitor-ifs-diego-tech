@@ -541,6 +541,16 @@
       "origin": "https://www.ifpb.edu.br/pro-reitoria/prpipg/editais/2026/edital-ndeg-01-2026-editora-ifpb",
       "portal": "IFPB"
     },
+    "352929349271457140e5419b3c76854d4da99b81e63fda940b8663cf032dae78": {
+      "date": "16/12/2026, 19:12",
+      "description": "Divulga o resultado final - Edital 161/2026 – Processo Seletivo Simplificado que visa selecionar profissionais interessados em atuar, na condição de professores formadores, nos cursos a serem ofertados pela Bolsa-Formação, na modalidade Educação Presencial.",
+      "doc": "Resultado Final – Edital 161/2026 – Seleção de Professor-Formador (Sapé)",
+      "edital": "edital-no-161-2026-selecao-de-professor-formador-sape",
+      "kind": "Documento publicado",
+      "link": "https://www.ifpb.edu.br/concursopublico/outros-editais/vigentes/edital-no-161-2026-selecao-de-professor-formador-sape/resultado_final_comeliminados.pdf",
+      "origin": "https://www.ifpb.edu.br/concursopublico/outros-editais/vigentes/edital-no-161-2026-selecao-de-professor-formador-sape",
+      "portal": "IFPB"
+    },
     "354b2e717b4374bfa3cf38e84fb7f734c2b228695ed5e6510869835e3fbdef9f": {
       "date": "19/06/2026, 14:51",
       "description": "ANEXO V – AUTORIZAÇÃO DO SETOR DE RECURSOS HUMANOS E ANUÊNCIA DA CHEFIA IMEDIATA",
@@ -2552,7 +2562,18 @@
       "portal": "IFPB"
     }
   },
-  "pending": {},
+  "pending": {
+    "352929349271457140e5419b3c76854d4da99b81e63fda940b8663cf032dae78": {
+      "date": "16/12/2026, 19:12",
+      "description": "Divulga o resultado final - Edital 161/2026 – Processo Seletivo Simplificado que visa selecionar profissionais interessados em atuar, na condição de professores formadores, nos cursos a serem ofertados pela Bolsa-Formação, na modalidade Educação Presencial.",
+      "doc": "Resultado Final – Edital 161/2026 – Seleção de Professor-Formador (Sapé)",
+      "edital": "edital-no-161-2026-selecao-de-professor-formador-sape",
+      "kind": "Documento publicado",
+      "link": "https://www.ifpb.edu.br/concursopublico/outros-editais/vigentes/edital-no-161-2026-selecao-de-professor-formador-sape/resultado_final_comeliminados.pdf",
+      "origin": "https://www.ifpb.edu.br/concursopublico/outros-editais/vigentes/edital-no-161-2026-selecao-de-professor-formador-sape",
+      "portal": "IFPB"
+    }
+  },
   "sent": [
     "99811db6ee499ffe7c260a57840fb0d10c438fe0d18c7de7938963a88df54c4c",
     "30e042791eb3aedebb2e39d9a26e88217efb58b460382f063f26077019e6edf0",
