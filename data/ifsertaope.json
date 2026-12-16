@@ -291,6 +291,16 @@
       "origin": "https://ifsertaope.edu.br/editais/edital-n-o-37-2026-selecao-de-estudantes-para-o-programa-de-bolsas-de-incentivo-academico-bia",
       "portal": "IFSertãoPE"
     },
+    "128a7a950b7583684236b69b3a4053e02c85ea372ee4c6ae24f7bb79dd425990": {
+      "date": "16/12/2026",
+      "description": "Ultima atualizacao: 16/12/2026 12:09 | Categoria: Cursos Técnicos , Ensino | Situacao: Vigente",
+      "doc": "Edital publicado no IFSertãoPE",
+      "edital": "Edital n.º 158/2026 – Matrículas para os cursos técnicos na modalidade Subsequente",
+      "kind": "Novo edital",
+      "link": "https://ifsertaope.edu.br/editais/edital-n-o-158-2026",
+      "origin": "https://ifsertaope.edu.br/editais/edital-n-o-158-2026",
+      "portal": "IFSertãoPE"
+    },
     "1290c3ed9495c67a208ec2f2b946b28cc13fd9e29960f17ae139c1e33dafd42b": {
       "date": "18/11/2026",
       "description": "Ultima atualizacao: 18/11/2026 19:01 | Categoria: Extensão | Situacao: Vigente",
@@ -993,7 +1003,7 @@
     },
     "447ee1704766d82afa751bce10d865fddaded0a8d6a09bdd45ac76264ea60400": {
       "date": "28/09/2026",
-      "description": "Ultima atualizacao: 15/12/2026 15:18 | Categoria: Ensino | Situacao: Encerrado",
+      "description": "Ultima atualizacao: 16/12/2026 12:09 | Categoria: Ensino | Situacao: Encerrado",
       "doc": "Edital publicado no IFSertãoPE",
       "edital": "Edital n.º 115/2026 – Processo Seletivo para os Cursos Técnicos de Nível Médio na Modalidade Subsequente (Pós-Médio)",
       "kind": "Novo edital",
@@ -2043,7 +2053,7 @@
     },
     "94c7c005d75065c9e756becbccda094f5ce4cd7d3572dafc9ff1765f6f586a94": {
       "date": "16/12/2026",
-      "description": "Ultima atualizacao: 16/12/2026 11:52 | Categoria: Cursos Técnicos , Ensino | Situacao: Vigente",
+      "description": "Ultima atualizacao: 16/12/2026 12:10 | Categoria: Cursos Técnicos , Ensino | Situacao: Vigente",
       "doc": "Edital publicado no IFSertãoPE",
       "edital": "Edital n.º 159/2026 – Matrículas para os cursos técnicos nas modalidades Médio Integrado e Proeja",
       "kind": "Novo edital",
@@ -3430,6 +3440,9 @@
     "3342960e405875f40e709d9b07b85604506abe514655987bedc4ebe6c1e2d1b9",
     "f40c2fe2b7b68382f323cf56bd7ab3346ec8b597a4104831874588c688457930",
     "d616eae723c2895479136d88bb1cce82c4c0cc3037f67a3dbda0c1b94ccebba9",
-    "2b28d6e27d095497565b52e89472a194873aa9c29e867a2580b03383dd0e930d"
+    "2b28d6e27d095497565b52e89472a194873aa9c29e867a2580b03383dd0e930d",
+    "fc3cba79f7d495a229ddf031f13d9fa7bfc02f2d00cf38e46f3e3e92f535886d",
+    "52ba967c1a70aec94eb090d737d8a8f3c2d97905eb66f6aea36c1d5a38fbb53e",
+    "c406e5249ad613bf3500ba700edad47381d855565473283b002d34c21d2833ca"
   ]
 }
