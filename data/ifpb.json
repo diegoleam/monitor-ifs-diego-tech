@@ -2501,6 +2501,16 @@
       "origin": "https://www.ifpb.edu.br/concursopublico/outros-editais/vigentes/edital-no-118-2026-selecao-de-agentes-para-o-programa-mulheres-mil",
       "portal": "IFPB"
     },
+    "fa540032502b4e1bf62ae70281df7de7a301acb937e95eac9e877398be3b4c86": {
+      "date": "16/12/2026, 13:56",
+      "description": "Altera o Resultado final do Edital nº 20/2026 - DGEP, referente ao código de Controle e Processos Industriais - Perfil 03.",
+      "doc": "Edital nº 028/2026 - DGEP",
+      "edital": "edital-no-020-2026-dgep",
+      "kind": "Documento publicado",
+      "link": "https://www.ifpb.edu.br/servidor/editais/2026/edital-no-020-2026-dgep/edital-28-2026-dgep-reitoria-ifpb.pdf",
+      "origin": "https://www.ifpb.edu.br/servidor/editais/2026/edital-no-020-2026-dgep",
+      "portal": "IFPB"
+    },
     "fa6546d14d909a78e99e27f6375407149d2f7ae6fec27b6948772ac0a2b3d82b": {
       "date": "04/12/2026, 17:44",
       "description": "Divulga a relação preliminar de candidatos inscritos - Edital 162/2026 do Processo Seletivo Simplificado que visa selecionar profissionais interessados em atuar, na condição de professores educadores, no Curso Superior de Bacharelado em Zootecnia do Campus Sousa, no ambito do PRONERA",
@@ -2563,6 +2573,7 @@
     "65a25db344efb7a747997532c2b102c57b0357cb03052efd128557073dfcc0d9",
     "b831ece1afe5e93e9cdf3db3c5e9572e2b2103413ae1060a97c2a2110f098cdc",
     "77a563b8e9b66d7ff0361c29a375b07237b0af372363dc774632c9f5a45f523c",
-    "b9b71e5841857e1736dc6a27990ab9157e33a6f1a2967e4d8336c92b4118467a"
+    "b9b71e5841857e1736dc6a27990ab9157e33a6f1a2967e4d8336c92b4118467a",
+    "fa540032502b4e1bf62ae70281df7de7a301acb937e95eac9e877398be3b4c86"
   ]
 }
