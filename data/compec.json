@@ -87,6 +87,15 @@
       "origin": "https://concursos.ifpb.edu.br/",
       "portal": "COMPEC IFPB"
     },
+    "391418d325e5688f71ed4716773c2b8c86194367f9e2395d6c0287a1a9c3976d": {
+      "date": "",
+      "doc": "Documentos publicados no Portal do Estudante do IFPB",
+      "edital": "Proc Sel para Mestrado em Engenharia Elétrica",
+      "kind": "Inscrição ou referência exclusiva COMPEC",
+      "link": "https://estudante.ifpb.edu.br/processoseletivo/processo/9/edicao/488",
+      "origin": "https://concursos.ifpb.edu.br/",
+      "portal": "COMPEC IFPB"
+    },
     "42d658adff5a194bc9f4a75a9efd32c8f4d4fc4cee53a9f17d0d411c3d5f0c1c": {
       "date": "",
       "description": "Inscrições: 19/11/2026 a 03/12/2026 | Situação: Em andamento",
@@ -310,6 +319,16 @@
       "origin": "https://concursos.ifpb.edu.br/",
       "portal": "COMPEC IFPB"
     },
+    "cb7ad53a8c904cecd62cefdc4bb318267b0a0da0d41b00bbb9ceab05ae73a7ff": {
+      "date": "",
+      "description": "Inscrições: 27/12/2026 a 01/02/2027 | Situação: Novo",
+      "doc": "Edital nº 47/2026",
+      "edital": "Proc Sel para Mestrado em Engenharia Elétrica",
+      "kind": "Novo processo seletivo",
+      "link": "https://concursos.ifpb.edu.br/processos_seletivos/concurso/c3b2d5a5-02d8-4d06-a203-7d739831678e/",
+      "origin": "https://concursos.ifpb.edu.br/",
+      "portal": "COMPEC IFPB"
+    },
     "ce45d00a3dd4b1b8631e106b4d02503033c236932bc70a06d3b79957bc10cbff": {
       "date": "",
       "doc": "Documentos publicados no Portal do Estudante do IFPB",
@@ -386,6 +405,7 @@
     "42d658adff5a194bc9f4a75a9efd32c8f4d4fc4cee53a9f17d0d411c3d5f0c1c",
     "a04f74683e56dddf8cee54fa9afccb8a083e49c0d4c77d4fc5670fc1a1876fc2",
     "dfc4726c559c1f87c63cb9b582481c9d0dca873c4072c1916a5c6e68b449495b",
-    "a462386ce11295379d9c7165e8657662b98a11b71bf929c4821980b85750df14"
+    "a462386ce11295379d9c7165e8657662b98a11b71bf929c4821980b85750df14",
+    "cb7ad53a8c904cecd62cefdc4bb318267b0a0da0d41b00bbb9ceab05ae73a7ff"
   ]
 }
